@@ -1,0 +1,12 @@
+{
+	"parent": "minecraft:block/cube",
+	"textures": {
+		"particle": "pulsering:block/projector_side",
+		"north": "pulsering:block/projector_front",
+		"south": "pulsering:block/projector_side",
+		"east": "pulsering:block/projector_side",
+		"west": "pulsering:block/projector_side",
+		"up": "pulsering:block/projector_top",
+		"down": "pulsering:block/projector_bottom"
+	}
+}

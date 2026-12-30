@@ -1,0 +1,8 @@
+{
+	"block.pulsering.projector": "Pulse Projector",
+	"block.pulsering.free_orb": "Pulse Orb",
+	"pulsering.command.spawned": "Orb spawned",
+	"pulsering.command.removed": "Orb removed",
+	"pulsering.command.none": "No orb found within 24 blocks",
+	"pulsering.command.blocked": "There is a block in the way"
+}

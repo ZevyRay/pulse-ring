@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"#": "minecraft:diamond",
+		"J": "minecraft:jukebox"
+	},
+	"pattern": [
+		"###",
+		"#J#",
+		"###"
+	],
+	"result": {
+		"count": 1,
+		"id": "pulsering:projector"
+	}
+}

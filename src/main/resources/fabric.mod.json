@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "pulsering",
+	"version": "${version}",
+	"name": "Pulse Ring",
+	"description": "A projector block with a floating ring or 3D ball that reacts to whatever your PC is playing.",
+	"authors": [
+		"Pulse Ring contributors"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.ruben.pulsering.PulseRing"
+		],
+		"client": [
+			"dev.ruben.pulsering.PulseRingClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"contributors": [
+		"Konsl (spicetify-visualizer)",
+		"Claude by Anthropic"
+	]
+}

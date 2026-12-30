@@ -1,0 +1,8 @@
+{
+	"block.pulsering.projector": "Pulse-projector",
+	"block.pulsering.free_orb": "Pulse-bol",
+	"pulsering.command.spawned": "Bol geplaatst",
+	"pulsering.command.removed": "Bol verwijderd",
+	"pulsering.command.none": "Geen bol gevonden binnen 24 blokken",
+	"pulsering.command.blocked": "Er staat een blok in de weg"
+}

@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "pulsering:block/projector"
+		},
+		"facing=east": {
+			"model": "pulsering:block/projector",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "pulsering:block/projector",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "pulsering:block/projector",
+			"y": 270
+		}
+	}
+}
